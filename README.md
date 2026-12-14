@@ -1,16 +1,23 @@
-## Hi there 👋
+# Merhaba, ben Efe 👋
 
-<!--
-**efegkcc/efegkcc** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Alanya Alaaddin Keykubat Üniversitesi'nde **Bilgisayar Mühendisliği** okuyorum. Web geliştirme ve yapay zeka destekli yazılım geliştirme üzerine çalışıyorum.
 
-Here are some ideas to get you started:
+## Şu an neler yapıyorum
+- 🌐 **Kuantek Teknoloji** için kurumsal web sitesi ve e-posta altyapısı
+- 🚀 **Allcraftvision** dijital ajansında kurucu ortak ve geliştirici
+- 📚 Algoritma, Python ve makine öğrenmesi temellerini geliştiriyorum
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projeler
+- **İngilizce Kelime Kartı Oyunu**: 1000 kelimelik, tarayıcı tabanlı quiz oyunu (HTML, CSS, JavaScript)
+- **[proje.algoritma](https://github.com/efegkcc/proje.algoritma)**: Flowgorithm ile algoritma akış diyagramı örnekleri
+- **Teknofest İnsansız Sualtı Sistemleri**: Alesta takımında tedarik ve pilotaj sorumlusu
+
+## Araçlar
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?logo=openjdk&logoColor=white)
+
+## Bağlantı
+[LinkedIn](https://www.linkedin.com/in/efe-gökçe-a312071b2)
