@@ -4,10 +4,8 @@ Alanya Alaaddin Keykubat Üniversitesi'nde **Bilgisayar Mühendisliği** okuyoru
 
 ## Şu an neler yapıyorum
 - 🌐 **Kuantek Teknoloji** için kurumsal web sitesi ve e-posta altyapısı
+- 🚀 **Allcraftvision** dijital ajansında kurucu ortak ve geliştirici
 - 📚 Algoritma, Python ve makine öğrenmesi temellerini geliştiriyorum
-
-## Daha önce
-- 🚀 **Allcraftvision** dijital ajansının kurucu ortaklarından biriydim (web projelerinde teknik geliştirici)
 
 ## Projeler
 - **İngilizce Kelime Kartı Oyunu**: 1000 kelimelik, tarayıcı tabanlı quiz oyunu (HTML, CSS, JavaScript)
